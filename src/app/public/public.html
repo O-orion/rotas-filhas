@@ -1,0 +1,43 @@
+<div class="p-6 bg-gray-100 min-h-screen">
+  <h1 class="text-4xl font-bold text-indigo-700 mb-6">🌎 Área Pública</h1>
+
+  <p class="text-xl mb-4">
+    Status de Login:
+
+    @if (isLoggedIn()) {
+      <span class="font-semibold text-green-600">
+        LOGADO (via Signal)
+      </span>
+    } @else {
+      <span class="font-semibold text-red-600">DESLOGADO (via Signal)</span>
+    }
+  </p>
+
+  <div class="flex space-x-4 mb-8">
+    <button
+      (click)="login()"
+      class="px-4 py-2 bg-green-500 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 transition duration-300"
+    >
+      Simular Login
+    </button>
+
+    <button
+      (click)="logout()"
+      class="px-4 py-2 bg-red-500 text-white font-semibold rounded-lg shadow-md hover:bg-red-700 transition duration-300"
+    >
+      Simular Logout
+    </button>
+  </div>
+
+  <h2 class="text-2xl font-semibold mb-3">Navegação:</h2>
+
+  <nav class="space-y-2">
+    <a
+      [routerLink]="['/admin/dashboard']"
+      class="block p-3 bg-indigo-100 text-indigo-800 rounded-lg hover:bg-indigo-200 transition"
+    >
+      Acessar Área Admin (Rota Protegida)
+    </a>
+  </nav>
+
+</div>
